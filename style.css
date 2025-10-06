@@ -1,0 +1,190 @@
+/* /* /* PSEUDO-CLASSES
+
+button:hover {
+  background-color: lightblue;
+}
+
+a:active {
+  color: red;
+}
+                
+input:focus {
+  border-color: green;
+}
+
+p:first-child {
+  font-weight: bold;
+}
+
+li:last-child {
+  color: blue;
+}
+
+li:nth-child(2) {
+  background-color: yellow;
+}
+
+.only-child-container p:only-child {
+  border: 1px solid red;
+}
+
+div:empty {
+  background-color: lightgray;
+  height: 20px;
+}
+
+input[type="checkbox"]:checked + label {
+  color: green;
+}
+
+input:disabled {
+  background-color: #ccc;
+}
+
+input:enabled {
+  border: 2px solid blue;
+}
+
+input:required {
+  border: 1px solid red;
+}
+
+input:optional {
+  border: 1px dashed gray;
+}
+
+input:valid {
+  background-color: lightgreen;
+}
+
+input:invalid {
+  background-color: pink;
+}
+
+input:in-range {
+  background-color: lightgreen;
+}
+
+input:out-of-range {
+  background-color: lightcoral;
+}
+
+input[readonly] {
+  background-color: #eee;
+}
+
+input:read-write {
+  background-color: white;
+}
+
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+#section1:target {
+  background-color: yellow;
+}
+
+p:not(.highlight) {
+  color: gray;
+}
+
+:is(h1, h2, h3) {
+  color: navy;
+}
+
+:where(article, section) {
+  padding: 10px;
+  background-color: #f0f8ff;
+}
+
+div:has(img) {
+  border: 2px solid green;
+}
+
+/* PSEUDO-ELEMENTS */
+
+/* h2::before {
+  content: "Hi ";
+  color: blue;
+}
+
+ h2::after {
+  content: " Thank you";
+  color: red;
+} */
+
+/* p::first-letter {
+  font-size: 200%;
+  color: green;
+}
+
+p::first-line {
+  font-weight: bolder;
+} */
+
+::selection {
+  background-color: palevioletred;
+  color: green;
+}
+
+input::placeholder {
+  color: gray;
+  font-style: italic;
+}
+
+li::marker {
+  color: red;
+}
+
+input[type="file"]::file-selector-button {
+  background-color: lightblue;
+  border: none;
+  padding: 4px 8px;
+}   
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    transform: rotate(360deg); 
+     position: absolute;
+    top: 500px;
+    left: 500px; 
+     rotate:  x 180deg; 
+     position: absolute; 
+   transform: scale(0.5);
+   animation-name: coloranimate;
+   animation-duration: 0.25s;
+   animation-timing-function: ease-in; 
+   animation-delay: 2s;
+   animation-iteration-count: infinite;
+   animation-direction: reverse;
+}
+div:hover{
+     background-color: brown;
+    color: white; 
+    transform: scale(2);
+    transition: rotate(180deg); 
+    transform: translate(-100px);
+    transform: skew(45deg);
+} 
+  @keyframes coloranimate{
+    from{
+      background-color: red;      
+    }
+    to{
+      background-color: blueviolet;
+    }
+  }
+     
+
+
+
+
+
+
